@@ -26,20 +26,20 @@ GitLab（有社区版）
 
 Git网址：https://git-scm.com/book/zh/v2
 ***
-* 配置user信息：
+** 配置user信息：**
 
-1.配置user.name
+`1`配置user.name
 
 $git config --global user.name 'your_name'
 
-2.配置user.emal
+`2`配置user.emal
 
 $git config --global user.email 'your_email@domain.com'
 
-3.查看Git所有配置
+`3`查看Git所有配置
 
 $ git config --list
 
-4.编辑配置文件：
+`4`编辑配置文件：
 
 $ git config --global --edit
