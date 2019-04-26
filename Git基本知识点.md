@@ -45,4 +45,4 @@ Git网址：https://git-scm.com/book/zh/v2
   $ git config --global --edit
 
 ***
-http://note.youdao.com/noteshare?id=4b4a8bd501d0a929acf737a1d4903f24&sub=FFFD2E74DD1D46118B6F8043C0FFF094
+![](C:\Users\Administrator\AppData\Local\YNote\Data\qq6214B4A3DA50A8C86EC67C8B05D3CDF0\EDD875FCD0DA400BAB8BFD42B615BFB4)
