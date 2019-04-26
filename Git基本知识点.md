@@ -30,16 +30,16 @@ Git网址：https://git-scm.com/book/zh/v2
 
 `1`配置user.name
 
-$git config --global user.name 'your_name'
+  $git config --global user.name 'your_name'
 
 `2`配置user.emal
 
-$git config --global user.email 'your_email@domain.com'
+  $git config --global user.email 'your_email@domain.com'
 
 `3`查看Git所有配置
 
-$ git config --list
+  $ git config --list
 
 `4`编辑配置文件：
 
-$ git config --global --edit
+  $ git config --global --edit
