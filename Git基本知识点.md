@@ -45,3 +45,4 @@ Git网址：https://git-scm.com/book/zh/v2
   $ git config --global --edit
 
 ***
+![](https://github.com/TracyZYJ/MyLearn/blob/master/images/1.png)
