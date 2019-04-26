@@ -26,7 +26,8 @@ GitLab（有社区版）
 
 Git网址：https://git-scm.com/book/zh/v2
 ***
-** 配置user信息：**
+**配置user信息：**
+**配置user信息：**
 
 `1`配置user.name
 
