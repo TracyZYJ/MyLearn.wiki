@@ -13,11 +13,17 @@
 `6`很容易定制工作流程
 ***
 **内容与顺序：**
-Git> 
+Git
+
 GitHub
+
 GitLab（有社区版）
+
+***
+
 * 下载：
 Git网址：https://git-scm.com/book/zh/v2
+***
 * 配置user信息：
 1.配置user.name
 $git config --global user.name 'your_name'
