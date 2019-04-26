@@ -22,7 +22,7 @@ GitLab（有社区版）
 
 ***
 
-*下载：***
+**下载：**
 Git网址：https://git-scm.com/book/zh/v2
 ***
 * 配置user信息：
