@@ -110,7 +110,7 @@ Git网址：https://git-scm.com/book/zh/v2
 
 `8`查看当前Git的所有分支
 
-       $ git branch -v 
+        $ git branch -v 
 
 ## 3.往仓库里添加文件
 
