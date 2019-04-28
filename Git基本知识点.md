@@ -30,19 +30,19 @@ Git网址：https://git-scm.com/book/zh/v2
 
 `1`配置user.name
 
-  $git config --global user.name 'your_name'
+       $ git config --global user.name 'your_name'
 
 `2`配置user.emal
 
-  $git config --global user.email 'your_email@domain.com'
+       $ git config --global user.email 'your_email@domain.com'
 
 `3`查看Git所有配置
 
-  $ git config --list
+       $ git config --list
 
 `4`编辑配置文件：
 
-$ git config --global --edit
+       $ git config --global --edit
 
 ***
 
@@ -52,65 +52,65 @@ $ git config --global --edit
 
 `1`用Git之前已经有项目代码
 
-$cd 项目代码所在的文件夹
+       $ cd 项目代码所在的文件夹
 
-$git init
+       $ git init
 
 `2`用Git之前还没有项目代码
 
-$cd 某个文件夹
+       $ cd 某个文件夹
 
-$git init your_project  #会在当前路径下创建和项目名称同名的文件夹
+       $ git init your_project  #会在当前路径下创建和项目名称同名的文件夹
 
-$cd your_project
+       $ cd your_project
 
 ## 2.给仓库上传文件基本命令
 
 `1`建立跟踪文件
 
-$ git commit -m 'Add readme'
+       $ git commit -m 'Add readme'
 
 当新加入的文件没有提示没有被Git管控的时候要先进行
 
-$ git commit
+       $ git commit
 
 敲回车后，会出现类似于vim的编辑模式，可以直接进行提交说明
 
 `2`Git管控文件
 
-$git add readme
+       $ git add readme
 
 `3`查看Git状态
 
-$git status #查看Git的状态,从中可以看见该文件已经存在于暂存区
+       $ git status #查看Git的状态,从中可以看见该文件已经存在于暂存区
 
 `4`查看日志：
 
-$ git log
+       $ git log
 
 `5`查看远程仓库：
 
-$ git remote -v
+       $ git remote -v
 
-origin	https://github.com/TracyZYJ/MyLearn.git (fetch)
+       origin	https://github.com/TracyZYJ/MyLearn.git (fetch)
 
-origin	https://github.com/TracyZYJ/MyLearn.git (push)
+       origin	https://github.com/TracyZYJ/MyLearn.git (push)
 
 不加参数是列出已经存在的远程分支，加参数是列出详细信息，在每一个名字后面列出其远程url。
 
 `6`添加Git已经跟踪过的文件
 
-$ git add -u
+       $ git add -u
 
 参数-u代表的是update，将工作空间被修改和被删除的文件添加到暂存区(不包含没有纳入Git管理的新增文件)
 
 `7`把项目文件添加到GitHub中
 
-$ git push origin
+       $ git push origin
 
 `8`查看当前Git的所有分支
 
-$ git branch -v 
+       $ git branch -v 
 
 ## 3.往仓库里添加文件
 
