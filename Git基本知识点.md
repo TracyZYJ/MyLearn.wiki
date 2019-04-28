@@ -50,13 +50,13 @@ $ git config --global --edit
 
 ## 1.两种常见方式：
 
-（1）用Git之前已经有项目代码
+`1`用Git之前已经有项目代码
 
 $cd 项目代码所在的文件夹
 
 $git init
 
-（2）用Git之前还没有项目代码
+`2`用Git之前还没有项目代码
 
 $cd 某个文件夹
 
@@ -66,7 +66,7 @@ $cd your_project
 
 ## 2.给仓库上传文件基本命令
 
-（1）建立跟踪文件
+`1`建立跟踪文件
 
 $ git commit -m 'Add readme'
 
@@ -76,19 +76,19 @@ $ git commit
 
 敲回车后，会出现类似于vim的编辑模式，可以直接进行提交说明
 
-（2）Git管控文件
+`2`Git管控文件
 
 $git add readme
 
-（3）查看Git状态
+`3`查看Git状态
 
 $git status #查看Git的状态,从中可以看见该文件已经存在于暂存区
 
-（4）查看日志：
+`4`查看日志：
 
 $ git log
 
-（5）查看远程仓库：
+`5`查看远程仓库：
 
 $ git remote -v
 
@@ -98,16 +98,16 @@ origin	https://github.com/TracyZYJ/MyLearn.git (push)
 
 不加参数是列出已经存在的远程分支，加参数是列出详细信息，在每一个名字后面列出其远程url。
 
-（6）添加Git已经跟踪过的文件
+`6`添加Git已经跟踪过的文件
 
 $ git add -u
 
 参数-u代表的是update，将工作空间被修改和被删除的文件添加到暂存区(不包含没有纳入Git管理的新增文件)
 
-（7）把项目文件添加到GitHub中
+`7`把项目文件添加到GitHub中
 
 $ git push origin
 
-（8）查看当前Git的所有分支
+`8`查看当前Git的所有分支
 
 $ git branch -v 
