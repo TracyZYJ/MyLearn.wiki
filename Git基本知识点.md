@@ -123,3 +123,7 @@ Git网址：https://git-scm.com/book/zh/v2
 （1）查看所有历史
 
        $ git log --all
+
+
+（2）测试
+       as飞机啊of就爱飞机啊案发后案件繁爱喝酒佛iajkefaeaejqiwejfqpe安慰法及其泡温泉票起违反敬爱为可减轻全微分急切网借款方请评委气温将俏皮可见其配偶期刊
