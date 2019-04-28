@@ -64,6 +64,8 @@ $git init your_project  #会在当前路径下创建和项目名称同名的文�
 
 $cd your_project
 
+***
+
 ## 2.给仓库上传文件基本命令
 
 （1）建立跟踪文件
