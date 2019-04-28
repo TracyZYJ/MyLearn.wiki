@@ -124,7 +124,40 @@ Git网址：https://git-scm.com/book/zh/v2
 
        $ git log --all
 
+（2）简洁查看Git版本历史的列表
 
-（2）测试
+       $ git log --oneline
 
-       $ as飞机啊of就爱飞机啊案发后案件繁爱喝酒佛iajkefaeaejqiwejfqpe安慰法及其泡温泉票起违反敬爱为可减轻全微分急切网借款方请评委气温将俏皮可见其配偶期刊
+（3）查看几个版本历史
+
+       $ git log -n4
+
+       [注]综合（1）和（2）
+
+       $ git log -n4 --oneline
+
+（4）创建分支
+
+       $ git branch -v  #查看分支
+
+       $ git checkout -b temp b1e36b59de764dade
+
+（5）图像化的查看Git的log分支
+
+       $ git log --all --graph 
+
+（6）查看所有分支最近 4 条单行的图形化历史
+
+       $ git log --oneline --all -n4 --graph
+
+（7）查看某个分支历史
+
+       $ git log --oneline temp
+
+（8）查看log帮助
+
+       $ git hlep log
+
+（9）跳转到git log 的帮助文档网页
+
+       $ git help --web log 
