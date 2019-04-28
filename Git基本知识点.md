@@ -122,4 +122,4 @@ $ git branch -v
 
 1. 查看所有历史
 
-                 $ git log --all
+    $ git log --all
