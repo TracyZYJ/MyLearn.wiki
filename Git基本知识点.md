@@ -42,7 +42,6 @@ Git网址：https://git-scm.com/book/zh/v2
 
 `4`编辑配置文件：
 
-  $ git config --global --edit
+$ git config --global --edit
 
 ***
-![](https://github.com/TracyZYJ/MyLearn/blob/master/images/1.png)
