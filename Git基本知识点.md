@@ -114,8 +114,12 @@ $ git branch -v
 
 ## 3.往仓库里添加文件
 
-* 上传文件流程
+`1`上传文件流程
 
 ![](https://github.com/TracyZYJ/MyLearn/blob/master/images/2.png)
 
-* 查看Git的版本历史
+`2`查看Git的版本历史
+
+1. 查看所有历史
+
+$ git log --all
