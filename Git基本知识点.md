@@ -161,6 +161,3 @@ Git网址：https://git-scm.com/book/zh/v2
 （9）跳转到git log 的帮助文档网页
 
        $ git help --web log 
-
-
-偏岭
